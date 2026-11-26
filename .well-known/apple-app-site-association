@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Z73BJX266Q.com.MattGates.SharedDiceRoller"],
+        "components": [
+          { "/": "/join/*", "comment": "Room invite links" },
+          { "/": "/join", "comment": "Room invite links without the trailing slash" }
+        ]
+      }
+    ]
+  }
+}
