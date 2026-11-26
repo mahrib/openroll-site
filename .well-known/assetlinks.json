@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.MattGates.SharedDiceRoller",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_PLAY_APP_SIGNING_SHA256"
+        "43:65:B5:BA:29:EA:37:13:32:C7:1C:F5:AB:12:5E:97:AD:04:EB:EC:AB:05:A1:55:0C:9A:FB:58:B3:07:1C:ED",
+        "5C:60:16:43:ED:42:36:68:D0:09:14:44:75:07:1A:F2:E0:E9:18:23:B7:EC:2A:EE:CD:82:EF:71:47:E2:9F:1A"
       ]
     }
   }

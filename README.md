@@ -31,7 +31,7 @@ The SharedDice repo is private, and free GitHub Pages needs a public repo, so th
 
 ## Android: `assetlinks.json`
 
-Replace `REPLACE_WITH_PLAY_APP_SIGNING_SHA256` with the **app signing key** SHA-256 from Play Console: **Test and release → Setup → App integrity → App signing**. (That page also has a ready-made Digital Asset Links JSON you can paste in.) To test sideloaded builds signed with the upload key, add the upload key's SHA-256 as a second entry in the array.
+Two fingerprints are listed: the Play **app signing key** (`43:65:B5…`, from Play Console → Protected with Play → App signing), which covers installs from Google Play, and the **upload key** (`5C:60:16…`, `Keystore/matt.keystore`), which covers release builds installed directly. Dev APKs use the debug key, so links in those open the browser instead.
 
 After installing, `adb shell pm get-app-links com.MattGates.SharedDiceRoller` should show `openroll.link: verified`. To force a re-check: `adb shell pm verify-app-links --re-verify com.MattGates.SharedDiceRoller`.
 
