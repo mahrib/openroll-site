@@ -83,11 +83,11 @@
     <h1>This invite link isn't complete</h1>
     <p>Ask your friend to share the room again, or open Open Roll and enter their two-word room code.</p>
     <a class="button" href="https://play.google.com/store/apps/details?id=com.MattGates.SharedDiceRoller">Get it on Google Play</a>
+    <a class="button" href="https://apps.apple.com/app/id6838490509">Download on the App Store</a>
   </div>
 </main>
 <script>
-  // Set once the app is live on the App Store, e.g. "https://apps.apple.com/app/id1234567890".
-  const APP_STORE_URL = "";
+  const APP_STORE_URL = "https://apps.apple.com/app/id6838490509";
   const PACKAGE = "com.MattGates.SharedDiceRoller";
   const PLAY_URL = "https://play.google.com/store/apps/details?id=" + PACKAGE;
 
@@ -121,7 +121,8 @@
     }
 
     const appStore = document.getElementById("appstore");
-    if (APP_STORE_URL) { appStore.href = APP_STORE_URL; appStore.hidden = false; }
+    appStore.href = APP_STORE_URL;
+    appStore.hidden = false;
     if (isIOS) document.getElementById("play").hidden = true;
     if (isAndroid) appStore.hidden = true;
 

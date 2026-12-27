@@ -41,7 +41,7 @@ Filled in for team `Z73BJX266Q` and bundle `com.MattGates.SharedDiceRoller`. If 
 
 ## App Store link
 
-When the app is live, set `APP_STORE_URL` near the bottom of `404.html`.
+The App Store address is `https://apps.apple.com/app/id6838490509`. It is in `APP_STORE_URL` near the bottom of `404.html`, in that page's "invite link isn't complete" section, and in `index.html`.
 
 ## Changing the domain
 
